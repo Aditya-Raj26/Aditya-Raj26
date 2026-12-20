@@ -16,11 +16,11 @@
 
 ### 👨‍💻 About Me
 
-- 🌱 Currently diving deeper into **DSA** and **.NET**
+- 🌱 Currently diving deeper into **DSA** and **ML**
 - 📂 Check out all my projects on **[GitHub Repositories](https://github.com/Aditya-Raj26?tab=repositories)**
-- 💬 Ask me about **C, C++, Python, JavaScript, Web Scraping, and AWS**
+- 💬 Ask me about **C++, Python, JavaScript, AI, ML**
 - 📫 Reach me on Discord: **Iqlipse_Ar** *(update if your handle changed)*
-- ⚡ Fun fact: No wild fun facts yet — just busy exploring the anime world 🤩
+- ⚡ Fun fact: No wild fun facts yet — just busy exploring the AI bubble 🤩
 
 <br clear="right"/>
 
