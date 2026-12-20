@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Aditya-Raj26">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Software+Developer+%7C+Full-Stack+%26+Cloud;Exploring+DSA+%26+.NET;Building+things+with+Code+%26+Curiosity;Anime+World+Explorer+%F0%9F%A4%A9" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Software+Developer+%7C+Full-Stack+%26+Cloud;Exploring+DSA+%26+ML;Building+things+with+Code+%26+Curiosity;AI+World+Explorer+%F0%9F%A4%A9" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About Me
 
-- 🌱 Currently diving deeper into **DSA** and **ML**
+- 🌱 Currently working on **DSA** and **ML** 
 - 📂 Check out all my projects on **[GitHub Repositories](https://github.com/Aditya-Raj26?tab=repositories)**
 - 💬 Ask me about **C++, Python, JavaScript, AI, ML**
 - 📫 Reach me on Discord: **Iqlipse_Ar** *(update if your handle changed)*
@@ -85,9 +85,6 @@
   <a href="https://www.linkedin.com/in/aditya-raj-918178205" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://twitter.com/aditya_raj26" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-  </a>
   <a href="https://www.instagram.com/aditya.rajj26" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
@@ -108,10 +105,9 @@
   <summary><b>⚙️ Things I use to get stuff done</b></summary>
   <br />
   <ul>
-    <li><b>OS:</b> macOS Sonoma</li>
+    <li><b>OS:</b> macOS Golden Gate</li>
     <li><b>Laptop:</b> MacBook Air M1</li>
     <li><b>Browser:</b> Google Chrome</li>
-    <li><b>Code Editor:</b> VS Code</li>
-    <li><b>To Stay Updated:</b> LinkedIn</li>
+    <li><b>Code Editor:</b> Visual Studio Code</li>
   </ul>
 </details>
